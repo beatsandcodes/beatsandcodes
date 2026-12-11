@@ -1,127 +1,53 @@
-# 👋 Hey, I'm Zaid
+# 👋 Hey, I'm Zaid Ahmad
 
-I’m building **AI-powered products** at the intersection of **technology, design, and real-world problem-solving**.
+I'm an **AI Engineer focused on building intelligent systems and production-oriented AI applications.**
 
-Previously worked in **social media management and music production**, where I learned how people think, what captures attention, and how digital products actually get used.
+My work revolves around LLM-powered systems, retrieval-augmented generation, AI agents, and the engineering challenges behind making AI applications reliable, efficient, and useful.
 
-Now focused on **software, UI/UX, and intelligent systems** — with an emphasis on building things people *actually use*.
+## 🧠 AI Engineering
 
----
+- **LLM Systems:** Model integrations, inference, prompting, structured outputs, and context management.
+- **RAG Engineering:** Embeddings, chunking, retrieval strategies, reranking, vector databases, and RAG evaluation.
+- **AI Agents:** Tool calling, agentic workflows, orchestration, and multi-step execution.
+- **LLM Evaluation:** Retrieval metrics, precision, recall, evaluation datasets, and system reliability.
+- **Real-time AI:** Streaming, WebSockets, voice interfaces, and multimodal integrations.
 
-## 🚀 Focus
+## 🧰 Technical Stack
 
-- 🧠 AI-first product thinking  
-- ⚡ Practical, execution-driven development  
-- 🎯 User-aware design (behavior > theory)  
+**Languages:** Python, JavaScript, TypeScript, SQL
 
----
+**AI/LLM:** OpenAI, Gemini, Claude, Groq, LangChain
 
-## 🧠 Skills
+**RAG & Retrieval:** Qdrant, Sentence Transformers, Embeddings, Vector Search
 
-### 💻 Development
-- Frontend development (React, modern JS frameworks)  
-- Backend fundamentals (Node.js, APIs, server-side workflows)  
-- Python for scripting, automation, and AI integrations  
-- Database & auth systems (Supabase, Firebase)  
+**Backend:** FastAPI, Node.js, Supabase, Firebase, REST APIs, WebSockets
 
-### 🎨 Design & Product
-- UI/UX design (Figma, interaction design)  
-- Product thinking (idea → execution → iteration)  
-- User behavior understanding (attention, retention, usability)  
+**Frontend:** React, Next.js, Vite, Tailwind CSS
 
-### 🤖 AI & Agent Systems
-- LLM API integration (multi-model systems)  
-- AI-powered interfaces (chat, copilots)  
-- Agent workflows (tool calling, multi-step reasoning)  
-- Prompt design & context handling  
-- Real-time AI (streaming, voice interfaces)  
+**Infrastructure:** Vercel, Git, GitHub, Google Cloud
 
----
+## 🚀 Selected Work
 
-## 🧰 Tech Stack
-
-<p align="left">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" />
-
-</p>
-
----
-
-## ⚙️ AI / Agent Stack
-
-<p align="left">
-
-<img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-
-</p>
-
-- Multi-model LLM APIs (OpenAI, Claude, Gemini)  
-- LangChain / orchestration basics  
-- Tool calling & function execution  
-- RAG (retrieval-augmented generation) concepts  
-- Streaming responses  
-
----
+- **Pocket Derma:** Built and launched an AI-powered skincare platform, reaching 250+ users through organic distribution.
+- **Real-time Voice Agent:** Developed an AI customer support agent using Gemini Live API and WebSockets.
+- **RAG Evaluation Harness:** Built a project exploring systematic evaluation of retrieval-augmented generation systems.
 
 ## 🏆 Highlights
 
-- 🚀 Reached **Round 2 of VibeCon** by Y Combinator & Emergent Labs  
-  *(selected among global builders working on AI-native products)*  
+- Reached Round 2 of **VibeCon by Y Combinator & Emergent Labs**.
 
----
+## 🔬 Currently Exploring
 
-## 🧠 How I Think
+- Advanced RAG architectures and retrieval optimization.
+- Agentic systems and multi-agent orchestration.
+- LLM inference, performance, and optimization.
+- Evaluation and reliability of AI systems.
+- Scalable AI infrastructure.
 
-I don’t separate:
+## 💼 Open to Opportunities
 
-- Code → how it works  
-- Design → how it feels  
-- Content → how it spreads  
+Open to **AI Engineer, Applied AI Engineer, and LLM Engineer** opportunities, including:
 
-Strong products win when all three align.
-
----
-
-## 📚 Currently Learning
-
-- Advanced frontend systems & performance  
-- AI agents & multi-agent architectures  
-- Scalable AI product design  
-
----
-
-## 🎯 Opportunities
-
-Open to:
-
-- 💼 Internships / Entry-level roles (Frontend, UI/UX, AI products)  
-- 🤝 Freelance work (design + development + product thinking)  
-- 🧠 Collaborations with builders  
-
----
-
-## 🤝 Connect
-
-- 🐦 Twitter/X: https://x.com/sadkhan00  
-
----
-
-## ⚡ Note
-
-This GitHub is a **live build log** — experiments, iterations, and real progress.
-
----
-
-> *I’m here to build things people actually use.*
+- Full-time roles and internships.
+- AI engineering collaborations and research.
+- Freelance AI development
